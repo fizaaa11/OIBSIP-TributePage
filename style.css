@@ -1,0 +1,170 @@
+ body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background-color: #0d0d0d;
+      color: #e6e6e6;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 100vh;
+    } 
+    .content {
+      padding: 4rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .location {
+      font-size: 0.9rem;
+      color: #aaa;
+      margin-bottom: 1rem;
+      font-style: italic;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+      color: #fefefe;
+    }
+
+    .years {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      color: #cfcfcf;
+    }
+
+    .description {
+      font-size: 1rem;
+      line-height: 1.7;
+      color: #bdbdbd;
+      margin-bottom: 2rem;
+    }
+
+    .description em {
+      color: #e6e6e6;
+      font-style: italic;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 0.6rem 1.2rem;
+      border: 1px solid #e6e6e6;
+      border-radius: 20px;
+      text-decoration: none;
+      color: #e6e6e6;
+      font-size: 0.9rem;
+      transition: background 0.3s ease;
+    }
+
+    .button:hover {
+      background: #e6e6e6;
+      color: #111;
+    }
+    .image-container {
+      background: url("https://karsh.org/wordpress/wp-content/uploads/2016/10/Yousuf-Karsh-Mother-Teresa-1988-1482x1960.jpg") no-repeat center center/cover;
+      position: relative;
+    }
+
+    .image-overlay {
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+      font-size: 0.9rem;
+      background: rgba(0,0,0,0.6);
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      color: #ddd;
+    }
+
+
+.content-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 5rem 3rem;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+  color: #fefefe;
+}
+
+.section-text {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #bdbdbd;
+  margin-bottom: 2rem;
+}
+
+.legacy-section {
+  background: #111;
+  color: #e6e6e6;
+}
+
+.quotes-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.quote {
+  background: #1a1a1a;
+  padding: 1.5rem;
+  border-radius: 12px;
+  font-style: italic;
+}
+
+.timeline-section {
+  background: #0d0d0d;
+  color: #e6e6e6;
+}
+
+.timeline {
+  border-left: 2px solid #333;
+  padding-left: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.timeline h3 {
+  color: #fefefe;
+  margin: 0;
+}
+
+.timeline p {
+  color: #bdbdbd;
+  margin: 0;
+}
+
+
+.footer {
+  background: #000;
+  color: #aaa;
+  text-align: center;
+  padding: 2rem;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+}
+
+.footer span {
+  color: #fff;
+  font-weight: bold;
+}
+    @media (max-width: 900px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+      .image-container {
+        min-height: 50vh;
+      }
+    }
